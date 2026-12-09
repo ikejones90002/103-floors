@@ -1,5 +1,7 @@
 # 103 Floors
 
+<img src="icon-512.png" alt="103 Floors icon" width="180" />
+
 A procedurally generated dungeon crawler built with [SPARK103](https://spark103.tech).
 
 Descend 103 floors, beat the Guardian, don't die.
