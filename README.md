@@ -6,6 +6,8 @@ Descend 103 floors, beat the Guardian, don't die.
 
 **Play it:** https://ikejones90002.github.io/103-floors/
 
+**Playable on all devices** — desktop with keyboard + mouse, phones and tablets with touch controls.
+
 ## Controls
 
 - **WASD / Arrow keys** — move
